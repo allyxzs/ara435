@@ -1,0 +1,21 @@
+{
+  "author": "allyxzs",
+  "bin": {
+    "ara435": "bin/ara435"
+  },
+  "description": "ARA 435 — Prisma: complexidade de funções decomposta em cores, 100% local. A função, decomposta em cores.",
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT",
+  "name": "ara435",
+  "private": true,
+  "scripts": {
+    "demo": "node --experimental-strip-types src/cli.ts demo",
+    "grafico": "node --experimental-strip-types src/cli.ts grafico",
+    "serve": "node --experimental-strip-types src/cli.ts serve",
+    "test": "node --experimental-strip-types --test \"tests/*.test.ts\""
+  },
+  "type": "module",
+  "version": "1.0.0"
+}

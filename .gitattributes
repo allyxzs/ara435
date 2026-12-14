@@ -1,0 +1,4 @@
+*.ts linguist-language=TypeScript
+*.tsx linguist-language=TypeScript
+assets/*.gif binary
+assets/*.png binary
