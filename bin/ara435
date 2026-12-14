@@ -1,0 +1,11 @@
+#!/bin/sh
+# ARA 435 — Prisma. TypeScript de tipos apagáveis: roda direto no
+# Node 22+ (com --experimental-strip-types) e no Node 24 (nativo),
+# sem build e sem node_modules.
+set -eu
+DIR=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+if node --experimental-strip-types -e "" 2>/dev/null; then
+  exec node --experimental-strip-types "$DIR/src/cli.ts" "$@"
+else
+  exec node "$DIR/src/cli.ts" "$@"
+fi
