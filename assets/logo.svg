@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="180" viewBox="0 0 620 180" role="img" aria-label="ARA 435 Prisma: prisma triangular decompondo um feixe branco em espectro">
+  <rect width="620" height="180" rx="14" fill="#0b0e13"/>
+  <polygon points="14,86 78,82 78,98 14,102" fill="#ffffff" opacity="0.92"/>
+  <polygon points="118,28 74,140 162,140" fill="#bfe9f5" fill-opacity="0.3" stroke="#eafcff" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="118" y1="28" x2="108" y2="140" stroke="#ffffff" stroke-opacity="0.35"/>
+  <polygon points="140,88 232,52 232,62 140,94" fill="#ff5a4e" opacity="0.85"/>
+  <polygon points="142,96 232,72 232,82 142,101" fill="#ff9f43" opacity="0.85"/>
+  <polygon points="144,103 232,92 232,102 144,108" fill="#ffd166" opacity="0.85"/>
+  <polygon points="146,110 232,112 232,122 146,115" fill="#3ddc84" opacity="0.85"/>
+  <polygon points="148,117 232,132 232,142 148,122" fill="#4cc9f0" opacity="0.85"/>
+  <rect x="82" y="140" width="72" height="8" fill="#2a3646"/>
+  <text x="262" y="88" fill="#f4f1e6" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="bold">ARA 435 · Prisma</text>
+  <text x="264" y="122" fill="#c9d4e0" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-style="italic">A função, decomposta em cores.</text>
+</svg>
